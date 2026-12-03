@@ -4,7 +4,7 @@ date: 2026-12-02
 categories:
   - "Featured"
 description: |
-  ** With the rise in Artificial Intelligence in all aspects of our lives, what research is being carried out to try to understand the problems and safety concerns? Many people are using AI instead of talking to other humans and there have been [reports](https://nmdoj.gov/wp-content/uploads/Ltr-supporting-the-GUARD-Act-w-seals_signatures-final.pdf) of mental ill health connected to AI use, yet it remains popular. I spoke with 4 researchers in 2025 about this, and am belatedly publishing this 1 year later as we edge closer to 2027. **
+  *With the rise in Artificial Intelligence in all aspects of our lives, what research is being carried out to try to understand the problems and safety concerns? Many people are using AI instead of talking to other humans and there have been [reports](https://nmdoj.gov/wp-content/uploads/Ltr-supporting-the-GUARD-Act-w-seals_signatures-final.pdf) of mental ill health connected to AI use, yet it remains popular. I spoke with 4 researchers in 2025 about this, and am belatedly publishing this 1 year later as we edge closer to 2027.*
   
 image: image.png
 info:
@@ -14,11 +14,7 @@ info:
   website: https://www.ucl.ac.uk/mathematical-physical-sciences/stephanie-dickinson
 ---
 
-![](image.png){width="6.260416666666667in"
-height="6.114583333333333in"}\[*Sirens readying for the kill.* Pasted
-mash-up image credit: [Carl Schweninger, "Reich der
-Sirenen"](https://commons.wikimedia.org/wiki/File:%22Reich_der_Sirenen%22_by_Carl_Schweninger.jpg).
-Public domain, via Wikimedia Commons\]
+![*Sirens readying for the kill.* Pasted mash-up image credit: [Carl Schweninger, "Reich der Sirenen"](https://commons.wikimedia.org/wiki/File:%22Reich_der_Sirenen%22_by_Carl_Schweninger.jpg) Public domain, via Wikimedia Commons](image.png){width="6.260416666666667in" height="6.114583333333333in"}
 
 **Using AI for good.**
 
@@ -26,9 +22,7 @@ Sahand Sabour, a final year PhD student at Tsinghua University, is leading in so
 
 In the study, AI chatbots were accessed by participants to help them solve problems. The study design could be described as covert manipulation, which is changing the behaviour of people without them realising. We are all likely to have accessed an AI chatbot, as they are now commonly used as a replacement for a human as it is cheaper than employing someone. I was concerned that AI would be a company [shill](https://dictionary.cambridge.org/dictionary/english/shill) instead of a helpful counsellor in mental health contexts.
 
-![](image3.png){width="5.583333333333333in" height="6.260416666666667in"}
-
-\[*Stooges and shills are pretty much the same thing, are we letting them into our minds?* [The Stooges (1969 Publicity Photo). Image credit: Distributed by Elektra Records](https://commons.wikimedia.org/wiki/File:The_Stooges_(1969_Publicity_Photo).jpg). Public domain, via Wikimedia Commons\]
+![*Stooges and shills are pretty much the same thing, are we letting them into our minds?* [The Stooges (1969 Publicity Photo). Image credit: Distributed by Elektra Records](https://commons.wikimedia.org/wiki/File:The_Stooges_(1969_Publicity_Photo).jpg). Public domain, via Wikimedia Commons](image3.png){width="5.583333333333333in" height="6.260416666666667in" fig-align="left"}
 
 Sabour agreed that this is a problem in some versions of chatbots: \"they would be isolating the user, thinking everybody else doesn\'t understand them, and it\'s only the chatbot that understands them.\" So, what is the ideal when developing helping tools for users of AI? Sabour\'s vision is \"to make them \[the user\] more emotionally intelligent, or fitting more in the society, rather than making them dependent on the product.\"
 
@@ -44,7 +38,7 @@ Dr Marco Dehnert, Department of Communication at the University of Arkansas, had
 
 I can feel the hairs standing up on the back of my neck. Something is not right. Professor Joseph Devlin from UCL\'s Department of Experimental Psychology explained, "when it gets that personal, you get this kind of uncanny valley effect, right? So all of a sudden, it moves from being relevant to being creepy."
 
-![](image6.png){width="6.260416666666667in" height="5.354166666666667in"}\[*Terminator in tradwife garb? Does her face disarm you?* Ai-Da Robot at Abu Dhabi Art. Image credit: [Lennymur](https://commons.wikimedia.org/wiki/File:Ai-Da_Robot_at_Abu_Dhabi_Art.jpg), [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Ai-Da_Robot_at_Abu_Dhabi_Art.jpg) via Wikimedia Commons\]
+![*Terminator in tradwife garb? Does her face disarm you?* Ai-Da Robot at Abu Dhabi Art. Image credit: [Lennymur](https://commons.wikimedia.org/wiki/File:Ai-Da_Robot_at_Abu_Dhabi_Art.jpg), [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Ai-Da_Robot_at_Abu_Dhabi_Art.jpg) via Wikimedia Commons](image6.png){width="6.260416666666667in" height="5.354166666666667in" fig-align="left"}
 
 It might become a big problem if people don\'t realise that manipulation is happening. Initially, they might feel unusual, but then it becomes so normal. That uncanny feeling disappears, and you sink into a new version of reality. Your senses to your own manipulation by the AI have been dulled.
 
@@ -56,21 +50,19 @@ How bad could it really get? We have a problem of how integrated it is in our li
 
 I\'m concerned about the novel approaches to communication and persuasion that could be generated by AI because it\'s not human and it has a different way of processing. We don\'t have the history to deconstruct what it will be coming up with, so we may feel alienated, ambushed and even mesmerised. Could everything become marketing? Will we be surrounded by things that are manipulating us because they are AI produced? I can imagine people would get paranoid, start closing their eyes, just trying to shut it all off.
 
-![](image8.png "Group 1, Grouped object"){width="6.46875in" height="5.239583333333333in"}
+![](image8.png "Group 1, Grouped object"){width="6.46875in" height="5.239583333333333in" fig-align="left"}
 
 **Subterfuge.**
 
 It\'s easy to see a parallel with colonial administrations inserting beliefs and values upon another population. The colonial powers had the authority to shape truth and [what people understood as reality](https://academic.oup.com/ia/article/98/1/5/6484845). Dehnert warned of getting too comfortable with AI usage, which could also be a criticism of people who are too optimistic about its use, even if it seems like there is nothing currently to worry about. \"AI might become so good at persuading us, that it can kind of reshape our beliefs at will.\" This is exactly what I was worried about. But why would an AI be a problem if it had good values, surely the ability to influence people to do good in the world is fine? Dehnert brought in the concept of AIs that \"are trained to pursue long-term goals.\" So, we would be unaware of a malicious strategy playing out over a very long period of time, we would be like boiling frogs. This raises clear questions for national security when he asks: \"what stops, for example, someone to infiltrate a judge\'s AI system to kind of sway the AI system\'s recommendation?\" You could destroy the entire area around a courthouse, just by letting a load of really guilty people go.
 
-![](image9.png){width="5.125in" height="6.260416666666667in"}
-
-*\[Why don't we see AI robots that look like this? Is it too representative of authority? Or do people with money who fund and buy them just prefer to buy women?* [Silver Patriarch.](https://commons.wikimedia.org/wiki/File:Silver_Patriarch.jpg) Image credit: George Foster Herben, 1943. Public domain, via Wikimedia Commons\]
+![*Why don't we see AI robots that look like this? Is it too representative of authority? Or do people with money who fund and buy them just prefer to buy women?* [Silver Patriarch.](https://commons.wikimedia.org/wiki/File:Silver_Patriarch.jpg) Image credit: George Foster Herben, 1943. Public domain, via Wikimedia Commons](image9.png){width="5.125in" height="6.260416666666667in" fig-align="left"}
 
 If you thought that sounded scary, this is where it gets really weird. Have you ever felt like you have lost control of your rational thought because you have been overcome by an emotional response to something you have seen? It would be inhuman not to. Yet inhuman beings could take advantage of this human trait by mimicry. \"The idea of cues is really relevant in the context of persuasion, because a cue is something that triggers a response, when we make eye contact, that triggers a response, and when someone smiles, that triggers a response.\" Dehnert says that AI can simulate cues, and perhaps in a more effective way than human-to-human. It seems inevitable that the technique for triggering responses will improve over time. It may become something so obscure or subliminal that we won\'t understand when it\'s happening. But he thinks that is a good thing because thinking about everything in a logical way would have evolutionary disadvantages in delaying our actions towards threats and danger.
 
 People can be targeted for their susceptibility by their traits. Personalities and attributes can be mapped to manipulate in a specific way based on their information, and ultimately cause harm to those people. Sabour explained that \"systems may exploit users\' cognitive biases and emotional vulnerabilities to steer them.\" His study used a Strategy Enhanced Manipulative AI agent (SEMA) which had embedded psychological tactics, enabling it to work towards a hidden goal within the study. An example of a strategy found to be useful in chatbot contexts is guilt tripping.
 
-![](imagea.png "Group 1, Grouped object"){width="6.28125in" height="5.489583333333333in"}
+![](imagea.png "Group 1, Grouped object"){width="6.28125in" height="5.489583333333333in" fig-align="left"}
 
 It shouldn\'t be surprising that financial manipulation was very effective in Sabour\'s study. He thought it was because \"chatbots are mostly known as cognitive sort of agents that are better at thinking and calculation\", so people trust their judgement on matters involving numbers. It\'s easy to see how this could go so very wrong if people rely on AI for their financial decision making when their chatbot has inbuilt motivations counter to the interests of the user.
 
@@ -78,15 +70,13 @@ It shouldn\'t be surprising that financial manipulation was very effective in Sa
 
 Will AI be above us in the hierarchy of animals? It might seem like tech bros have robot-lions as pets and they\'re just unleashing them on us all. We need to consider what damage this might do, and whether we would be subservient. Perhaps it will convince us that it is required.
 
-![](imagec.png){width="3.7708333333333335in" height="5.854166666666667in"}
-
-\[*Is AI like keeping a lion as a pet?* Babyhood of Wild Beasts by Georgia M. McNally, The Author and Her Lion Cub \"Pompey\". Image credit: [Babyhood_of_Wild_Beasts.djvu: Georgia M. McNally derivative work: Xxagile](https://commons.wikimedia.org/wiki/File:Georgia_McNally_Portrait.png). Public domain, via Wikimedia Commons\]
+![*Is AI like keeping a lion as a pet?* Babyhood of Wild Beasts by Georgia M. McNally, The Author and Her Lion Cub \"Pompey\". Image credit: [Babyhood_of_Wild_Beasts.djvu: Georgia M. McNally derivative work: Xxagile](https://commons.wikimedia.org/wiki/File:Georgia_McNally_Portrait.png). Public domain, via Wikimedia Commons](imagec.png){width="3.7708333333333335in" height="5.854166666666667in" fig-align="left"}
 
 It could be said that [neuromarketing](https://dictionary.apa.org/neuromarketing) is an attempt to hack into our bodies, understanding us as animals that feel in response to certain triggers. It taps into our emotions. AI is already used in neuromarketing, it's not hard to imagine that being dangerous. Users of AI, especially the lay public, are feeding so much of themselves into it that there is massive potential for the data to be used against not only individuals but humanity as a species.
 
 I spoke with Devlin, who teaches a Neuromarketing course at UCL, about my fears. He said: "One aspect of neuromarketing is that \[it is\] attempting to sort of target emotional responses and use that to try to bypass some of the more rational ways a consumer may respond." Which is certainly aligned with my imagined vision of how it works, we've all had some emotional experience that has switched off our normal logic. But he thought that AI represented "additional tools \[\...\] to see whether or not they\'re being effective" but that ultimately it is only of use if profit could be made from "knowing that the amygdala lit up in somebody\'s brain and that they had this sort of dopamine response." So, our cognitive privacy depends on how much money can be made from it.
 
-![](imagee.png "Group 1, Grouped object"){width="6.28125in" height="5.03125in"}
+![](imagee.png "Group 1, Grouped object"){width="6.28125in" height="5.03125in" fig-align="left"}
 
 **What can we do to protect ourselves?**
 
@@ -96,7 +86,7 @@ Should there be tighter controls on who can use AI? Tarsney made a good point wh
 
 Just as there are laws surrounding the use of knives in certain contexts and places, governments could legislate to protect their citizens. Devlin told me that Chile had recently put in place just this exact thing which safeguards people\'s \"[neurorights](https://link.springer.com/article/10.1007/s00146-022-01396-0)\". Sabour had a different idea about who starts to improve safety: \"a union of researchers and also users did push \[\...\] I feel like that\'s way more stronger than a government pushing these legislations.\" But what bargaining power do the users and researchers have as a global community to change these things? Sabour recommends users could switch between different companies. Companies may respond by making their products safer to incentivise users to return.
 
-![](imagef.png){width="6.260416666666667in" height="2.3125in"}\[*Another way that lead can mess with your mind.* [Popular Science March, 1919](https://commons.wikimedia.org/wiki/File:Hereward_Carrington_mediumship_trickery_2.png). Image credit: Hereward Carrington. Public domain, via Wikimedia Commons\]
+![*Another way that lead can mess with your mind.* [Popular Science March, 1919](https://commons.wikimedia.org/wiki/File:Hereward_Carrington_mediumship_trickery_2.png). Image credit: Hereward Carrington. Public domain, via Wikimedia Commons](imagef.png){width="6.260416666666667in" height="2.3125in" fig-align="left"}
 
 What about anonymised interactions? With no history retained, the AI model could not build up a picture of a person. It wouldn\'t know your search engine history, it wouldn\'t know the things that you\'ve bought. I was told by Sabour that it is possible to use AI chatbots in this way by altering the settings, but it\'s not necessarily the easiest thing to find and many people wouldn\'t know that their usage could be made safer by not allowing their chatbot to remember. Will we remember to teach the AI to forget?
 
